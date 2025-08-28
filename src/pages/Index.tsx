@@ -1,13 +1,37 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { FeatureShowcase } from "@/components/FeatureShowcase";
 
 const Index = () => {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
-    </div>
+    <main className="min-h-screen bg-background">
+      {/* Hero Section */}
+      <section className="flex min-h-screen items-center justify-center bg-surface-light">
+        <div className="text-center">
+          <h1 className="mb-6 text-5xl font-bold text-text-dark lg:text-6xl">
+            Feature Showcase
+          </h1>
+          <p className="mx-auto max-w-2xl text-xl text-text-muted">
+            Experience our interactive feature demonstration with smooth animations and responsive design
+          </p>
+        </div>
+      </section>
+
+      {/* Feature Showcase */}
+      <FeatureShowcase />
+      
+      {/* Additional Content Section */}
+      <section className="min-h-screen bg-surface-light">
+        <div className="container mx-auto flex items-center justify-center px-6 py-16">
+          <div className="text-center">
+            <h2 className="mb-6 text-4xl font-bold text-text-dark">
+              Continue Scrolling
+            </h2>
+            <p className="text-lg text-text-muted">
+              This section demonstrates that the showcase doesn't interfere with normal page scrolling
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
   );
 };
 

@@ -61,7 +61,25 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
-				}
+				},
+				'text-dark': 'hsl(var(--text-dark))',
+				'text-muted': 'hsl(var(--text-muted))',
+				'surface-light': 'hsl(var(--surface-light))'
+			},
+			backgroundImage: {
+				'gradient-pink-purple': 'var(--gradient-pink-purple)',
+				'gradient-blue-cyan': 'var(--gradient-blue-cyan)', 
+				'gradient-purple-blue': 'var(--gradient-purple-blue)',
+				'gradient-orange-red': 'var(--gradient-orange-red)',
+				'gradient-green-teal': 'var(--gradient-green-teal)'
+			},
+			boxShadow: {
+				'elegant': 'var(--shadow-elegant)',
+				'phone': 'var(--shadow-phone)'
+			},
+			transitionTimingFunction: {
+				'smooth': 'cubic-bezier(0.4, 0, 0.2, 1)',
+				'spring': 'cubic-bezier(0.34, 1.56, 0.64, 1)'
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
