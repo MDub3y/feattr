@@ -11,9 +11,11 @@ interface IPhoneMockupProps {
 
 export const IPhoneMockup = ({ feature, onPrevious, onNext, isAnimating }: IPhoneMockupProps) => {
   return (
-    <div className="relative mx-auto w-full max-w-sm lg:max-w-md">
+    <div className="relative flex justify-center mx-auto w-full max-w-sm lg:max-w-md">
       {/* iPhone Frame */}
-      <div className="relative aspect-[9/19.5] w-full rounded-[3rem] bg-black p-3 shadow-phone">
+      <div className="relative h-[600px] w-[310px] aspect-[9/19.5] rounded-[3rem] bg-black p-3 shadow-[0_0_12px_rgba(255,255,255,0.08),0_0_20px_rgba(0,0,0,0.6)]
+      before:absolute before:inset-0 before:rounded-[3rem] 
+      before:border before:border-white/10 before:pointer-events-none">
         {/* Screen */}
         <div className="relative h-full w-full overflow-hidden rounded-[2.2rem] bg-black">
           {/* Dynamic Gradient Background */}

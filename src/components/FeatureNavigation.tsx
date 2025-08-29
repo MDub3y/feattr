@@ -10,12 +10,12 @@ export const FeatureNavigation = ({ features, activeFeature, onFeatureClick }: F
   return (
     <div className="space-y-8">
       {/* Header */}
-      <div className="space-y-2">
+      <div className="mx-12 space-y-2">
         <h3 className="text-2xl font-bold text-text-dark">Feature Showcase</h3>
       </div>
       
       {/* Feature List */}
-      <div className="space-y-6">
+      <div className="mx-20 space-y-6">
         {features.map((feature, index) => (
           <div key={feature.id} className="relative">
             {/* Active Indicator */}

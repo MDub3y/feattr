@@ -4,6 +4,7 @@ interface UseScrollNavigationProps {
   totalFeatures: number;
   activeFeature: number;
   setActiveFeature: (index: number) => void;
+  offset?: number;
 }
 
 export const useScrollNavigation = ({ 
