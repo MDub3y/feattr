@@ -1,73 +1,68 @@
-# Welcome to your Lovable project
+# 📱 Feature Showcase
 
-## Project info
+An interactive **Feature Showcase section** built with **React + TypeScript + TailwindCSS**, styled to mimic an iPhone mockup with sticky scroll behavior and smooth transitions.  
+Built with **Bun** for blazing fast installs and dev runtime.
 
-**URL**: https://lovable.dev/projects/811c95e4-ea97-4ab7-bd40-b23af27c23c3
+---
 
-## How can I edit this code?
+## ✨ Features
 
-There are several ways of editing your application.
+- 📌 **Sticky scroll behavior** → The showcase locks while you scroll through features.  
+- 🎯 **Feature navigation** → Clickable points on the right to activate a feature.  
+- ⬅️➡️ **Arrow navigation** → Switch features inside the iPhone mockup.  
+- 📱 **Responsive UI** → Optimized for mobile, tablet, and desktop.  
+- 🎨 **Polished visuals** → iPhone-style frame with subtle glow and gradient screens.  
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/811c95e4-ea97-4ab7-bd40-b23af27c23c3) and start prompting.
+## 🚀 Getting Started
 
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+### 1. Clone the repo
+```bash
+git clone https://github.com/MDub3y/feattr.git
+cd feattr
 ```
 
-**Edit a file directly in GitHub**
+### 2. Install Dependencies
+```bash
+bun install
+```
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+### 3. Run the development server
+```bash
+bun dev
+```
 
-**Use GitHub Codespaces**
+---
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 🛠️ Tech Stack
 
-## What technologies are used for this project?
+- ⚡ **React + TypeScript**
+- 🎨 **TailwindCSS**
+- 🍞 **Bun** (package manager + runtime)
+- 🎭 **Lucide Icons** for arrows
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## 📱 Responsive Design
 
-## How can I deploy this project?
+- **Desktop** → iPhone mockup on left, clickable feature list on right  
+- **Tablet** → Balanced mockup sizing, proper spacing  
+- **Mobile** → Vertical layout, tap-friendly navigation  
 
-Simply open [Lovable](https://lovable.dev/projects/811c95e4-ea97-4ab7-bd40-b23af27c23c3) and click on Share -> Publish.
+---
 
-## Can I connect a custom domain to my Lovable project?
+## 🧪 How It Works
 
-Yes, you can!
+1. **Scroll Behavior**
+   - The section sticks when entering viewport.
+   - Each scroll advances the feature index (1 → 5).
+   - After the last feature, normal scroll resumes.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+2. **Navigation**
+   - Clickable feature points update iPhone + text.
+   - Left/right arrows cycle through features seamlessly.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+3. **Animation**
+   - Smooth fade/slide transitions when switching features.
+   - Subtle iPhone glow for a polished UI feel.
